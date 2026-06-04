@@ -3,7 +3,7 @@
 define('HOST', 'db');
 define('DATABASE', 'kruidenierp4');
 define('USER', 'root');
-define('PASSWORD','H00rnb33ck');
+define('PASSWORD','');
 $dbconn='';
 //connectie maken
 try {
